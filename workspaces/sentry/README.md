@@ -1,10 +1,7 @@
-# [Backstage](https://backstage.io)
+# Sentry plugin for Backstage
 
-This is your newly scaffolded Backstage App, Good Luck!
+This workspace contains a plugin for viewing [Sentry](https://sentry.io) issues in Backstage.
 
-To start the app, run:
+## Plugins
 
-```sh
-yarn install
-yarn dev
-```
+- [sentry](./plugins/sentry/README.md): Frontend plugin that shows Sentry issues for an entity.
