@@ -1,10 +1,8 @@
-# [Backstage](https://backstage.io)
+# New Relic plugins for Backstage
 
-This is your newly scaffolded Backstage App, Good Luck!
+This workspace contains plugins for viewing [New Relic](https://newrelic.com) data in Backstage.
 
-To start the app, run:
+## Plugins
 
-```sh
-yarn install
-yarn start
-```
+- [newrelic](./plugins/newrelic/README.md): Frontend plugin that lists your New Relic applications and their performance metrics.
+- [newrelic-dashboard](./plugins/newrelic-dashboard/README.md): Frontend plugin that shows links to and snapshots of New Relic dashboards on entity pages.
